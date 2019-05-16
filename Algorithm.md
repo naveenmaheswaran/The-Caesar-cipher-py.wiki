@@ -17,3 +17,5 @@ Cipher Text:   XYZABCDEFGHIJKLMNOPQRSTUVW
 
 Formula:
 ![formula](https://cdn-images-1.medium.com/max/800/1*DZVOUL45cTL2LAvoY4oRxA.png)
+
+![formula decrypt](https://cdn-images-1.medium.com/max/800/1*uQEoPVpBU8rzGg5lwrBo4A.png)
